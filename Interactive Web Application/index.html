@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Web App - To-Do List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">TaskMaster</div>
+        <ul class="nav-links">
+            <li><a href="#todo-section">To-Do</a></li>
+            <li><a href="#completed-section">Completed</a></li>
+        </ul>
+    </nav>
+
+    <section class="todo-section" id="todo-section">
+        <h1>Interactive To-Do List</h1>
+        <div class="input-container">
+            <input type="text" id="taskInput" placeholder="Enter a new task">
+            <button id="addTaskBtn" class="btn">Add Task</button>
+        </div>
+
+        <ul id="taskList">
+            <!-- Tasks will appear here -->
+        </ul>
+    </section>
+
+    <section class="completed-section" id="completed-section">
+        <h2>Completed Tasks</h2>
+        <ul id="completedList">
+            <!-- Completed tasks appear here -->
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

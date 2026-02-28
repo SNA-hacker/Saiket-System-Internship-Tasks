@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Blogging Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">BlogSpace</div>
+        <ul class="nav-links">
+            <li><a href="#addBlog">Add Blog</a></li>
+            <li><a href="#viewBlog">View Blog</a></li>
+        </ul>
+    </nav>
+
+    <!-- Add Blog Section -->
+    <section class="blog-section" id="addBlog">
+        <h1>Add Blog Post</h1>
+        <form id="blogForm">
+            <input type="text" id="title" placeholder="Post Title" required>
+            <textarea id="content" rows="5" placeholder="Write your content..." required></textarea>
+            <button type="submit" class="submit-btn">Add Post</button>
+        </form>
+    </section>
+
+    <!-- View Blog Section -->
+    <section class="blog-section" id="viewBlog">
+        <h2>Published Posts</h2>
+        <div id="blogPosts" class="posts-container">
+            <!-- Blog posts appear here -->
+        </div>
+    </section>
+
+    <script src="script.js">
+    </script>
+</body>
+</html>

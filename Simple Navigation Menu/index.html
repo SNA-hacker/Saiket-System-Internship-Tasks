@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Navigation Menu Advanced</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">MyWebsite</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+
+            <!-- Dropdown -->
+            <li class="dropdown">
+                <a href="#services" class="dropbtn">Services ▼</a>
+                <ul class="dropdown-content">
+                    <li><a href="#web">Web Design</a></li>
+                    <li><a href="#app">App Development</a></li>
+                    <li><a href="#seo">SEO</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+            <!-- Search bar -->
+            <li>
+                <input type="text" placeholder="🔍 Search..." class="search-bar">
+            </li>
+
+            <!-- Button -->
+            <li><button class="nav-btn">Sign Up</button></li>
+        </ul>
+    </nav>
+
+    <!-- Sections -->
+    <section id="home">
+        <h1>Home</h1>
+        <p>Welcome to MyWebsite. This is the home section.</p>
+    </section>
+
+    <section id="about">
+        <h1>About</h1>
+        <p>Learn more about our mission and team.</p>
+    </section>
+
+    <section id="services">
+        <h1>Services</h1>
+        <p>We offer web design, development, and more.</p>
+    </section>
+
+    <section id="contact">
+        <h1>Contact</h1>
+        <p>Get in touch with us via email or phone.</p>
+    </section>
+
+</body>
+</html>

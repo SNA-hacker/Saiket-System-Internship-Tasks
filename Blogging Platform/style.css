@@ -1,0 +1,176 @@
+:root {
+    --primary-color: #656D3F;      /* Olive green for logo & highlights */
+    --secondary-color: #492828;    /* Dark brown for navbar background */
+    --background-color: #ECECEC;   /* Light gray for page background */
+    --text-color: #84934A;         /* Greenish text for main content */
+    --hover-color: #4F592E;        /* Darker green for hover effects */
+    --button-color: #656D3F;       /* Olive green for buttons */
+    --button-hover: #4F592E;       /* Darker olive on hover */
+    --card-color: #ffffff;          /* White cards for blog posts */
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: var(--secondary-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--card-color);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: #ECECEC; /* light color for links */
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: var(--hover-color);
+}
+
+/* Blog Sections */
+.blog-section {
+    padding: 80px 50px;
+    background-color: var(--card-color);
+    max-width: 800px;
+    margin: 50px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.blog-section h1, .blog-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* Form inputs */
+#blogForm input,
+#blogForm textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+#blogForm input:focus,
+#blogForm textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(101,109,63,0.3);
+}
+
+.submit-btn {
+    background-color: var(--button-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: var(--button-hover);
+}
+
+/* Blog Posts */
+.posts-container {
+    margin-top: 30px;
+}
+
+.post-card {
+    background-color: var(--card-color);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.post-card h3 {
+    margin: 0 0 10px 0;
+    color: var(--secondary-color);
+}
+
+.post-card p {
+    margin: 0 0 15px 0;
+    color: var(--text-color);
+}
+
+/* Edit/Delete buttons */
+.post-card button {
+    padding: 5px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background-color: #84934A; /* Greenish */
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #6b7a36;
+}
+
+.delete-btn {
+    background-color: var(--primary-color); /* Olive green */
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #4F592E;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .blog-section {
+        padding: 50px 20px;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
